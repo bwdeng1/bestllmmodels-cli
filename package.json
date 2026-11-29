@@ -1,0 +1,36 @@
+{
+  "name": "bestllmmodels-cli",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI to inspect daily Arena LLM leaderboards, compare models, and check API pricing via Best LLM Models.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://bestllmmodels.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/bwdeng1/bestllmmodels-cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/bwdeng1/bestllmmodels-cli/issues"
+  },
+  "keywords": [
+    "llm",
+    "ai",
+    "leaderboard",
+    "arena",
+    "benchmark",
+    "compare-llm",
+    "cli",
+    "developer-tools",
+    "bestllmmodels"
+  ],
+  "bin": {
+    "bestllmmodels": "./bin/bestllmmodels.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node ./bin/bestllmmodels.mjs",
+    "test": "node --test tests/*.test.mjs"
+  }
+}
